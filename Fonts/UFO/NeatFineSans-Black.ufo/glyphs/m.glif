@@ -4,8 +4,8 @@
   <unicode hex="006D"/>
   <outline>
     <contour>
-      <point x="395" y="1" type="line"/>
-      <point x="579" y="1" type="line"/>
+      <point x="395" y="0" type="line"/>
+      <point x="579" y="0" type="line"/>
       <point x="579" y="329" type="line" smooth="yes"/>
       <point x="579" y="446"/>
       <point x="491" y="529"/>
@@ -22,14 +22,14 @@
       <point x="395" y="294" type="curve" smooth="yes"/>
     </contour>
     <contour>
-      <point x="56" y="1" type="line"/>
-      <point x="249" y="1" type="line"/>
+      <point x="56" y="0" type="line"/>
+      <point x="249" y="0" type="line"/>
       <point x="249" y="517" type="line"/>
       <point x="56" y="517" type="line"/>
     </contour>
     <contour>
-      <point x="725" y="1" type="line"/>
-      <point x="909" y="1" type="line"/>
+      <point x="725" y="0" type="line"/>
+      <point x="909" y="0" type="line"/>
       <point x="909" y="329" type="line" smooth="yes"/>
       <point x="909" y="446"/>
       <point x="821" y="529"/>

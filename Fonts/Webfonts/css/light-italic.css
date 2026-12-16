@@ -8,7 +8,7 @@
   font-weight: 300;
   font-style: italic;
   src: 
-    local('Neat Fine Sans'),
-    url('../Webfonts/WOFF2/NeatFineSans-LightItalic.woff2') format('woff2'), 
-    url('../Webfonts/WOFF/NeatFineSans-LightItalic.woff') format('woff');
+    local('Neat Fine Sans Light Italic'), local('NeatFineSans-LightItalic'),
+    url('../WOFF2/NeatFineSans-LightItalic.woff2') format('woff2'), 
+    url('../WOFF/NeatFineSans-LightItalic.woff') format('woff');
 }

@@ -23,8 +23,12 @@ for ttf_path in sorted(glob.glob(os.path.join(TTF_DIR, "NeatFineSans-*.ttf"))):
 
 for vf_name in ["NeatFineSans[wght]", "NeatFineSans-Italic[wght]"]:
     ttf_path = os.path.join(VARIABLE_DIR, f"{vf_name}.ttf")
-    font = TTFont(ttf_path)
-    font.flavor = "woff2"
-    font.save(os.path.join(VARIABLE_DIR, f"{vf_name}.woff2"))
+    # Also written into Webfonts/WOFF2 so the Webfonts folder (and its release
+    # archive) is self-contained: css/variable.css, imported by css/index.css,
+    # points there.
+    for out_dir in (VARIABLE_DIR, WOFF2_DIR):
+        font = TTFont(ttf_path)
+        font.flavor = "woff2"
+        font.save(os.path.join(out_dir, f"{vf_name}.woff2"))
 
 print("Webfonts generated.")

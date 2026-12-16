@@ -733,7 +733,7 @@ transform = "{1, 0, 0, 1, 182, 170}";
 }
 );
 layerId = "119329DF-C854-46E0-93EC-7E8A22DFCA4F";
-width = 799;
+width = 785;
 },
 {
 components = (
@@ -2803,7 +2803,7 @@ transform = "{1, 0, 0, 1, 66, -769}";
 }
 );
 layerId = "84328D8E-4D54-44EF-AF5C-0364B1C28646";
-width = 644;
+width = 624;
 },
 {
 components = (
@@ -2817,7 +2817,7 @@ transform = "{1, 0, 0, 1, 64, -769}";
 }
 );
 layerId = "119329DF-C854-46E0-93EC-7E8A22DFCA4F";
-width = 660;
+width = 625;
 },
 {
 components = (
@@ -3915,7 +3915,7 @@ transform = "{1, 0, 0, 1, 130, 170}";
 }
 );
 layerId = "88AF04C7-891B-4BE3-8AB1-6195D630646B";
-width = 330;
+width = 326;
 }
 );
 leftKerningGroup = I;
@@ -7793,16 +7793,16 @@ nodes = (
 "199 442 OFFCURVE",
 "199 486 CURVE SMOOTH",
 "199 570 OFFCURVE",
-"274 629 OFFCURVE",
-"380 629 CURVE SMOOTH",
-"441 629 OFFCURVE",
-"514 593 OFFCURVE",
-"555 543 CURVE",
-"612 600 LINE",
-"559 659 OFFCURVE",
-"467 700 OFFCURVE",
-"388 700 CURVE SMOOTH",
-"230 700 OFFCURVE",
+"274 628 OFFCURVE",
+"380 628 CURVE SMOOTH",
+"441 628 OFFCURVE",
+"514 592 OFFCURVE",
+"555 542 CURVE",
+"612 599 LINE",
+"559 658 OFFCURVE",
+"467 699 OFFCURVE",
+"388 699 CURVE SMOOTH",
+"230 699 OFFCURVE",
 "119 603 OFFCURVE",
 "119 467 CURVE SMOOTH",
 "119 388 OFFCURVE",
@@ -7852,16 +7852,16 @@ nodes = (
 "191 415 OFFCURVE",
 "191 490 CURVE SMOOTH",
 "191 584 OFFCURVE",
-"293 664 OFFCURVE",
-"415 664 CURVE SMOOTH",
-"492 664 OFFCURVE",
-"564 629 OFFCURVE",
-"608 575 CURVE",
-"634 601 LINE",
-"579 663 OFFCURVE",
-"500 700 OFFCURVE",
-"417 700 CURVE SMOOTH",
-"275 700 OFFCURVE",
+"293 663 OFFCURVE",
+"415 663 CURVE SMOOTH",
+"492 663 OFFCURVE",
+"564 628 OFFCURVE",
+"608 574 CURVE",
+"634 600 LINE",
+"579 662 OFFCURVE",
+"500 699 OFFCURVE",
+"417 699 CURVE SMOOTH",
+"275 699 OFFCURVE",
 "155 600 OFFCURVE",
 "155 481 CURVE SMOOTH",
 "155 397 OFFCURVE",
@@ -14070,7 +14070,7 @@ transform = "{1, 0, 0, 1, 32, -770}";
 }
 );
 layerId = "84328D8E-4D54-44EF-AF5C-0364B1C28646";
-width = 598;
+width = 570;
 },
 {
 components = (
@@ -14084,7 +14084,7 @@ transform = "{1, 0, 0, 1, 24, -770}";
 }
 );
 layerId = "119329DF-C854-46E0-93EC-7E8A22DFCA4F";
-width = 573;
+width = 542;
 },
 {
 components = (
@@ -14098,7 +14098,7 @@ transform = "{1, 0, 0, 1, -41, -812}";
 }
 );
 layerId = "88AF04C7-891B-4BE3-8AB1-6195D630646B";
-width = 548;
+width = 539;
 }
 );
 leftKerningGroup = e;
@@ -18094,7 +18094,7 @@ transform = "{1, 0, 0, 1, 180, 0}";
 }
 );
 layerId = "84328D8E-4D54-44EF-AF5C-0364B1C28646";
-width = 638;
+width = 637;
 },
 {
 components = (
@@ -19996,7 +19996,7 @@ transform = "{1, 0, 0, 1, 25, 0}";
 }
 );
 layerId = "84328D8E-4D54-44EF-AF5C-0364B1C28646";
-width = 349;
+width = 348;
 },
 {
 components = (
@@ -22246,7 +22246,7 @@ transform = "{1, 0, 0, 1, 251, 0}";
 }
 );
 layerId = "84328D8E-4D54-44EF-AF5C-0364B1C28646";
-width = 527;
+width = 526;
 },
 {
 components = (
@@ -42810,6 +42810,10 @@ weightClass = Light;
 },
 {
 customParameters = (
+{
+name = styleMapFamilyName;
+value = "Neat Fine Sans";
+},
 {
 name = typoAscender;
 value = 795;

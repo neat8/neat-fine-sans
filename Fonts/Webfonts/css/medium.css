@@ -8,7 +8,7 @@
   font-weight: 500;
   font-style: normal;
   src: 
-    local('Neat Fine Sans'),
-    url('../Webfonts/WOFF2/NeatFineSans-Medium.woff2') format('woff2'), 
-    url('../Webfonts/WOFF/NeatFineSans-Medium.woff') format('woff');
+    local('Neat Fine Sans Medium'), local('NeatFineSans-Medium'),
+    url('../WOFF2/NeatFineSans-Medium.woff2') format('woff2'), 
+    url('../WOFF/NeatFineSans-Medium.woff') format('woff');
 }

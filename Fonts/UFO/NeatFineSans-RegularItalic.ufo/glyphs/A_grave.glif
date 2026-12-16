@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Agrave" format="2">
-  <advance width="799"/>
+  <advance width="785"/>
   <unicode hex="00C0"/>
   <anchor x="684" y="0" name="bottom"/>
   <anchor x="471" y="874" name="top"/>

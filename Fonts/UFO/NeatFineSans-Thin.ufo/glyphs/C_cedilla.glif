@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ccedilla" format="2">
-  <advance width="747"/>
+  <advance width="752"/>
   <unicode hex="00C7"/>
   <anchor x="431" y="0" name="bottom"/>
   <anchor x="431" y="687" name="top"/>

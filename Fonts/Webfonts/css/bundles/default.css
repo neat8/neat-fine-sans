@@ -13,8 +13,8 @@
   font-weight: 300;
   font-style: normal;
   font-display: swap;
-  src: local('Neat Fine Sans'), url('../../Webfonts/WOFF2/NeatFineSans-Light.woff2') format('woff2'),
-    url('../../Webfonts/WOFF/NeatFineSans-Light.woff') format('woff');
+  src: local('Neat Fine Sans Light'), local('NeatFineSans-Light'), url('../../WOFF2/NeatFineSans-Light.woff2') format('woff2'),
+    url('../../WOFF/NeatFineSans-Light.woff') format('woff');
 }
 
 /* regular */
@@ -23,8 +23,8 @@
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  src: local('Neat Fine Sans'), url('../../Webfonts/WOFF2/NeatFineSans-Regular.woff2') format('woff2'),
-    url('../../Webfonts/WOFF/NeatFineSans-Regular.woff') format('woff');
+  src: local('Neat Fine Sans Regular'), local('NeatFineSans-Regular'), url('../../WOFF2/NeatFineSans-Regular.woff2') format('woff2'),
+    url('../../WOFF/NeatFineSans-Regular.woff') format('woff');
 }
 
 /* medium */
@@ -33,8 +33,8 @@
   font-weight: 500;
   font-style: normal;
   font-display: swap;
-  src: local('Neat Fine Sans'), url('../../Webfonts/WOFF2/NeatFineSans-Medium.woff2') format('woff2'),
-    url('../../Webfonts/WOFF/NeatFineSans-Medium.woff') format('woff');
+  src: local('Neat Fine Sans Medium'), local('NeatFineSans-Medium'), url('../../WOFF2/NeatFineSans-Medium.woff2') format('woff2'),
+    url('../../WOFF/NeatFineSans-Medium.woff') format('woff');
 }
 
 /* semi bold */
@@ -43,6 +43,6 @@
   font-weight: 600;
   font-style: normal;
   font-display: swap;
-  src: local('Neat Fine Sans'), url('../../Webfonts/WOFF2/NeatFineSans-SemiBold.woff2') format('woff2'),
-    url('../../Webfonts/WOFF/NeatFineSans-SemiBold.woff') format('woff');
+  src: local('Neat Fine Sans Semi Bold'), local('NeatFineSans-SemiBold'), url('../../WOFF2/NeatFineSans-SemiBold.woff2') format('woff2'),
+    url('../../WOFF/NeatFineSans-SemiBold.woff') format('woff');
 }
